@@ -1,0 +1,689 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+.hamburger {
+  display: none;
+  filter: invert(1);
+}
+
+.washing-degree-container {
+  display: none;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+h5 {
+  font-weight: 600;
+}
+
+header {
+  background-color: black;
+  color: rgb(248, 247, 241);
+  padding-top: 20px;
+  padding-left: 100px;
+  padding-right: 100px;
+  white-space: nowrap;
+  height: 90px;
+  z-index: 100;
+  top: 0;
+  right: 0;
+  left: 0;
+  margin-right: 0;
+}
+
+.logo-text h1 {
+  display: block;
+  margin-top: 0;
+  font-size: 50px;
+  font-family: impact,sans-serif;
+  letter-spacing: 4px;
+  margin-bottom: 0;
+  cursor: pointer;
+  margin-left: -4px;
+}
+
+hr {
+  width: 22px;
+
+}
+
+.logo-text {
+  display: inline-block;
+  margin-left: 5px;
+  margin-top: 0;
+  cursor: pointer;
+}
+
+.below-logo-text {
+  display: inline-block;
+  margin-bottom: -20px;
+  font-size: 9px;
+  margin-left: 17px;
+  font-family: sans-serif;  
+}
+
+.right-line {
+  margin-left: 111px;
+  margin-top: -7px;
+}
+
+.left-line {
+  margin-left: -8px;
+  margin-bottom: -15px;
+}
+
+.nav-box {
+  display: inline-block;
+  margin-top: 10px;
+  vertical-align: top;
+  width: 70% ;
+
+}
+
+.nav-links {
+  margin-left: 24px;
+  display: inline-block;
+  font-size: 18px;
+  cursor: pointer;
+  color: white;
+  display: inline-block;
+}
+
+.products-box {
+  margin-left: 24px;
+  display: inline-block;
+}
+
+.about-box {
+
+  display: inline-block;
+}
+
+.contact-box {
+
+  display: inline-block;
+}
+
+.login-box {
+
+  display: inline-block;
+}
+
+.register-box {
+
+  display: inline-block;
+}
+
+.back-to-store-button {
+  padding: 9px 15px;
+  border: solid 2px;
+  background-color: white;
+  margin-top: 50px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.jeans-container {
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.img-container {
+  display: inline-block;
+  width: 45%;
+}
+
+.jeans-img {
+  height: 680px;
+  width: 100%;
+  margin-top: 14px;
+}
+
+.other-jean-imgs img {
+  width: 32.53%;
+  display: inline-block;
+}
+
+.Jeans-description-box {
+  width: 50%;
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 24px;
+  padding-left: 10px;
+}
+
+h4 {
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  font-size: 22px;
+  letter-spacing: 1px;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 37px;
+  font-weight: 600;
+}
+
+.new-price {
+  display: inline-block ;
+  margin-right: 8px;
+  font-weight: 600;
+}
+
+.old-price {
+  display: inline-block;
+  text-decoration: line-through;
+  color: gray;
+  vertical-align: top;
+  font-weight: 600;
+}
+
+.price-box {
+  display: inline-block;
+  margin-top: 24px;
+}
+
+.jean-span {
+  display: inline-block;
+}
+
+.size-box button {
+  height: 26px;
+  width: 14%;
+  padding: 4px 40px;
+  background-color: white;
+  color: black;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+.choose-your-size-button {
+  cursor: pointer;
+}
+
+.choose-your-size-button:focus {
+  background-color: black;
+  color: white;
+  transition: 0.3s;
+}
+
+.size-box {
+  width: 100%;
+  white-space: wrap;
+}
+
+.acheter-box {
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  padding: 6px 115px;
+  margin-bottom: 10px;
+  margin-left: 170px;
+  margin-top: 24px;
+  cursor: pointer;
+}
+
+.ajouter-au-panier-box {
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  padding: 6px 71.5px;
+  margin-left: 170px;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.description-text-container {
+  width: auto;
+}
+
+.description-text-container h5 {
+  margin-bottom: 10;
+}
+
+.out-of-stock-size {
+  opacity: 0.4;
+}
+
+
+.other-jean-imgs {
+  width: auto;
+}
+
+.similar-products-container img {
+  width: 100%;
+}
+
+.similar-products-container div {
+  display: inline-block;
+  width: 23%;
+  margin: 0;
+  margin-right: 10px; 
+}
+
+.similar-products-container p {
+  margin-bottom: 8px;
+}
+
+.similar-products-container h5 {
+  display: inline-block;
+  margin-top: 0;
+  height: 30px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.similar-products-container div {
+  cursor: pointer;
+}
+
+.contact-container {
+  margin-top: 80px;
+  margin-left: 500px;
+  margin-bottom: 150px;
+}
+
+.contact-container h1 {
+  display: block;
+  font-weight: 500;
+  margin-left: 100px;
+}
+
+.contact-container h3 {
+  margin-left: 150px;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+form {
+  width: 50%;
+}
+
+.contact-container input {
+  border: 3px black solid ;
+  height: 50px;
+  width: 85%;
+  margin-bottom: 10px;
+  padding-left: 24px;
+  font-size: 16px;
+  display: block;
+}
+
+.name-box::placeholder {
+  padding-left: 135px;
+}
+
+.email-box::placeholder {
+  padding-left: 110px;
+}
+
+.subject-box::placeholder {
+  padding-left: 130px;
+}
+
+.message-box::placeholder {
+  padding-left: 127px;
+}
+
+.contact-container input::placeholder {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.contact-container button {
+  height: 40px;
+  width: 65%;
+  margin-left: 55px;
+  margin-right: 55px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+footer {
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: rgba(128, 128, 128, 0.075);
+  padding-top: 70px;
+  margin: 0;
+  padding-bottom: 50px;
+}
+
+.footer-description-box {
+  display: inline-block;
+  width: 32%;
+  line-height: 1.6;
+  
+}
+
+h2 {
+  font-weight: 600;
+}
+
+footer p {
+  font-weight: 500;
+}
+
+footer img {
+  height: 70px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.socials-box {
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 150px;
+}
+
+
+
+
+
+@media (max-width: 600px) and (min-width:426px){
+  header {
+    max-width: 600px;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    position: relative;
+  }
+  nav {
+    width: 30%;
+  }
+  .nav-box {
+    width: 0%;
+    margin-left: -20px;
+    display: none;
+  }
+  .nav-box a {
+    font-size: 14px;
+    margin-left: 8px;
+  }
+  .hamburger {
+    float: right;
+    display: block;
+    margin-top: -50px;
+    margin-left: 400px;
+    width: 35px;
+  }
+  .login-box {
+    margin-left: 20px !important;
+  }
+  main {
+    padding: 0 24px !important;
+    max-width: 600px;
+  }
+  .jeans-img {
+    height: 100%;
+  }
+  .Jeans-description-box {
+    width: 52%;
+    height: auto;
+  }
+  h4 {
+    letter-spacing: 0;
+    line-height: 1.3;
+    white-space: wrap;
+    font-size: 16px;
+  }
+  .other-jean-imgs img {
+    width: 32% !important;
+  }
+  .img-container {
+    width: 45%;
+  }
+  .size-box button {
+    width: 15px;
+    padding: 3px 30px !important;
+    padding-right: 38px !important;
+    font-size: 11px;
+  }
+  .acheter-box {
+    padding: 10px 41px;
+    font-size: 11px;
+    margin-left: 75px;
+    border: none;
+    border-radius: 15px;
+    
+  }
+  .ajouter-au-panier-box {
+    padding: 10px 10px;
+    font-size: 11px;
+    margin-left: 75px;
+    border-radius: 15px;
+  }
+  body {
+    overflow-x: hidden;
+  }
+  .back-to-store-button {
+    font-size: 10px;
+    padding: 10px;
+    margin-top: 24px;
+  }
+  header {
+    padding: 5px 24px;
+    padding-top: 24px;
+  }
+  .description-text-container {
+    display: inline-block; 
+    margin-left: -280px;
+    margin-right: 10px; 
+    padding-left: 24px;
+  }
+  .similar-products-container p {
+    font-size: 13px;
+  }
+
+  .similar-products-container h5 {
+    font-size: 10px;
+    margin-right: 0 !important;
+  }
+  .contact-container {
+    margin-left: 125px;
+    margin-bottom: 80px;
+    margin-top: 80px;
+  }
+  .contact-container h1 {
+    font-size: 20px;
+    margin-left: 100px;
+  }
+  .contact-container input {
+    padding-left: 60px;
+    width: 250px;
+  }
+  .contact-container input::placeholder {
+    padding-left: 70px;
+  }
+  .email-box::placeholder {
+    padding-left: 50px !important;
+  }
+  .contact-container button {
+    margin: 0 85px;
+  }
+  footer {
+    padding: 24px;
+    width: 550px;
+  }
+  footer h2 {
+    display: block;
+    width: 550px;
+  }
+  footer p {
+    width: 550px;
+  }
+  .socials-box {
+    margin-left: 0;
+    width: 550px;
+  }
+}
+@media (max-width: 426px) {
+  main {
+    width: 377px !important;
+    padding: 0 24px;
+  }
+  header {
+    padding: 0 24px;
+    width: 377px;
+  }
+  .nav-box {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+    margin-top: -50px;
+    float: right;
+    margin-left: 300px;
+    width: 35px;
+  }
+  .jeans-container {
+    width: 377px;
+  }
+  .jeans-img {
+    width: 377px;
+    height: 400px;
+    display: block;
+  }
+  .Jeans-description-box {
+    width: 100%;
+    padding-left: 0 !important;
+  }
+  .other-jean-imgs {
+    width: 377px;
+  }
+  .other-jean-imgs img {
+    width: 32%;
+  }
+  h4 {
+    font-size: 30px;
+    font-weight: medium;
+  }
+  .washing-degree-container {
+    display: revert;
+  }
+  .washing-degree-container h4 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 24px;
+    margin-bottom: 10px;
+  }
+  .choose-your-washing-degree-button {
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    border-radius: 13px;
+    height: 26px;
+    padding: 4px 16px;
+    margin-right: 5px;
+    border: solid 2px;
+  }
+  .choose-your-washing-degree-button:focus {
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+  }
+  .size-box h5 {
+    margin-top: 35px;
+    font-size: 19px;
+    font-weight: 600;
+  } 
+  .size-box button {
+    height: 25px;
+    padding: 4px 32px;
+    margin-right: 10px;
+    margin: 0 ;
+    margin-right: 4px !important;
+    margin-bottom: 6px !important;
+    line-height: 16px;
+    text-align: center;
+  }
+  .acheter-box {
+    width: 370px;
+    height: 40px;
+    margin: 0;
+    margin-bottom: 10px !important;
+    margin-top: 24px !important;
+    font-size: 15px;
+  }
+  .ajouter-au-panier-box {
+    width: 370px;
+    height: 40px;
+    margin: 0;
+    font-size: 15px;
+    margin-bottom: 24px !important;
+  }
+  .description-text-container h5 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 0;
+  }
+  .first-description-paragraph {
+    font-size: 16.6px;
+  }
+  .second-description-paragraph,.third-description-paragraph {
+    display: none;
+  }
+  .similar-products-container h2 {
+    font-size: 26px;
+    font-weight: 600;
+  }
+  .similar-products-container div {
+    width: 46%;
+  }
+  .similar-products-container p {
+    margin-top: 0;
+  }
+  .similar-products-container h5 {
+    font-size: 13px !important;
+  }
+  .contact-container {
+    margin-left: 0;
+    margin-top: 40px;
+    margin-bottom: 70px;
+  }
+  .contact-container h1 {
+    margin-bottom: 20px;
+  }
+  form input {
+    width: 345px !important;
+  }
+  .contact-container button {
+    margin-left: 83px;
+    margin-right: 83px;
+    width: 210px;
+  }
+  footer {
+    padding: 0 24px !important;
+  }
+  .footer-description-box {
+    width: 100%;
+  }
+  .socials-box {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+  footer h2 {
+    margin-left: 0 !important;
+    font-size: 21px;
+  }
+  footer img {
+    margin-left: 0 !important;
+  }
+}
